@@ -1,0 +1,196 @@
+/* Chat container */
+#chatContainer {
+    width: 500px;
+    max-width: 90%;
+    margin: 40px auto;
+    background-color: #f0f4ff; /* light blue background */
+    border-radius: 15px;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    height: 600px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+/* Chat messages container */
+#chatBox {
+    flex: 1;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px;
+    background-color: #ffffff; /* white background for messages */
+    border-radius: 10px;
+}
+
+/* User message */
+.user-msg {
+    background-color: #2563eb; /* blue */
+    color: white;
+    padding: 10px 15px;
+    border-radius: 20px 20px 0 20px;
+    max-width: 70%;
+    align-self: flex-end;
+    word-wrap: break-word;
+}
+
+/* Bot (AI) message */
+.bot-msg {
+    background-color: #ffffff; /* white */
+    color: #111; /* dark text */
+    padding: 10px 15px;
+    border-radius: 20px 20px 20px 0;
+    max-width: 70%;
+    align-self: flex-start;
+    word-wrap: break-word;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+/* Input area container */
+#inputContainer {
+    display: flex;
+    gap: 10px;
+    padding-top: 10px;
+    border-top: 1px solid #ddd;
+}
+
+/* Input field */
+#userInput {
+    flex: 1;
+    padding: 12px 15px;
+    border-radius: 25px;
+    border: 1px solid #2563eb;
+    outline: none;
+}
+
+/* Send button */
+#sendBtn {
+    padding: 12px 20px;
+    background-color: #2563eb; /* blue */
+    color: #fff;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+#sendBtn:hover {
+    background-color: #1d4ed8; /* darker blue on hover */
+}
+
+/* Scrollbar styling */
+#chatBox::-webkit-scrollbar {
+    width: 6px;
+}
+
+#chatBox::-webkit-scrollbar-thumb {
+    background-color: rgba(0,0,0,0.2);
+    border-radius: 3px;
+}
+
+/* Typing indicator */
+#typing {
+    font-style: italic;
+    color: #555;
+    margin: 5px 0;
+}
+/* Chat container */
+#chatContainer {
+    width: 500px;
+    max-width: 90%;
+    margin: 40px auto;
+    background-color: #f0f4ff;
+    border-radius: 15px;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    height: 600px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+/* Chat messages container */
+#chatBox {
+    flex: 1;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px;
+    background-color: #ffffff;
+    border-radius: 10px;
+}
+
+/* User message */
+.user-msg {
+    background-color: #2563eb;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 20px 20px 0 20px;
+    max-width: 70%;
+    align-self: flex-end;
+    word-wrap: break-word;
+}
+
+/* Bot (AI) message */
+.bot-msg {
+    background-color: #ffffff;
+    color: #111;
+    padding: 10px 15px;
+    border-radius: 20px 20px 20px 0;
+    max-width: 70%;
+    align-self: flex-start;
+    word-wrap: break-word;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+/* Input area container */
+#inputContainer {
+    display: flex;
+    gap: 10px;
+    padding-top: 10px;
+    border-top: 1px solid #ddd;
+}
+
+/* Input field */
+#userInput {
+    flex: 1;
+    padding: 12px 15px;
+    border-radius: 25px;
+    border: 1px solid #2563eb;
+    outline: none;
+}
+
+/* Send button */
+#sendBtn {
+    padding: 12px 20px;
+    background-color: #2563eb;
+    color: #fff;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+#sendBtn:hover {
+    background-color: #1d4ed8;
+}
+
+/* Scrollbar styling */
+#chatBox::-webkit-scrollbar {
+    width: 6px;
+}
+
+#chatBox::-webkit-scrollbar-thumb {
+    background-color: rgba(0,0,0,0.2);
+    border-radius: 3px;
+}
+
+/* Typing indicator */
+#typing {
+    font-style: italic;
+    color: #555;
+    margin: 5px 0;
+}
